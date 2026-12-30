@@ -1,0 +1,6 @@
+{
+  "name": "PRIVATECHAT",
+  "description": "Your Identity. Your Privacy. Your Conversations. A private messaging web application built with quiet security and user control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
