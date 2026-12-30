@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { MotionConfig } from 'framer-motion';
 import { ThemeProvider } from './context/ThemeContext';
 import { AuthProvider } from './context/AuthContext';
@@ -37,7 +37,7 @@ export default function App() {
       <ThemeProvider>
         <AuthProvider>
           <MotionConfig reducedMotion="user">
-            <BrowserRouter>
+            <HashRouter>
               <ScrollToTop />
               <Routes>
                 <Route path="/" element={<LandingPage />} />
@@ -80,7 +80,7 @@ export default function App() {
                 />
                 <Route path="*" element={<Navigate to="/" replace />} />
               </Routes>
-            </BrowserRouter>
+            </HashRouter>
           </MotionConfig>
         </AuthProvider>
       </ThemeProvider>
